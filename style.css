@@ -1,0 +1,267 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #191d20;
+  color: #ffffff;
+}
+
+/* MAIN LAYOUT */
+.main {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* ================= SIDEBAR ================= */
+.side-bar {
+  width: 22%;
+  min-width: 260px;
+  background: linear-gradient(180deg, #000000, #111111);
+  padding: 25px 20px;
+  overflow-y: auto;
+}
+
+.logo {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.logo img {
+  width: 230px;
+  height: 230px;
+}
+
+.menu-title {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.slogan {
+  font-size: 13px;
+  color: #ff3b3b;
+}
+
+.quick-links,
+.about-us {
+  margin-top: 30px;
+}
+
+.quick-links h4,
+.about-us h4 {
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+.link-list {
+  padding-left: 18px;
+}
+
+.link-list li {
+  font-size: 14px;
+  margin-bottom: 6px;
+  cursor: pointer;
+  color: #d1d5db;
+  transition: color 0.2s ease;
+}
+
+.link-list li:hover {
+  color: #ff3b3b;
+}
+
+/* MAIN CONTENT  */
+.main-content {
+  width: 78%;
+  background: #191d20;
+  overflow-y: auto;
+  position: relative;
+  padding-top: 70px;
+}
+
+/* ================= NAVBAR ================= */
+.nav-element {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 78%;
+  height: 64px;
+  background: #1f2327;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 0 20px;
+  z-index: 100;
+}
+
+/* SEARCH BAR */
+.search {
+  flex: 1;
+}
+
+.search form {
+  display: flex;
+  align-items: center;
+  background: #2a2f34;
+  height: 40px;
+  padding: 0 14px;
+  border-radius: 8px;
+}
+
+.search i {
+  color: #9aa0a6;
+  font-size: 14px;
+  margin-right: 10px;
+}
+
+.search input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #e5e7eb;
+  font-size: 14px;
+}
+
+.search input::placeholder {
+  color: #9aa0a6;
+}
+
+/* NAV BUTTONS */
+.red-btn {
+  background: #ff2d2d;
+  border: none;
+  color: white;
+  height: 40px;
+  padding: 0 40px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.red-btn:hover {
+  background: #e12626;
+}
+
+.signup {
+  margin-left: 10px;
+}
+
+/* USER LOGO */
+.small-logo {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+}
+
+/* ================= HERO ================= */
+.hero-img {
+  padding: 20px;
+}
+
+.hero-img img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+/* ================= MENU ================= */
+.menu-section {
+  padding: 30px;
+}
+
+.menu-section h2 {
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.menu-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+/* TEXT */
+.menu-text h3 {
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.menu-text p {
+  margin: 6px 0 0;
+  color: #d1d5db;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+/* ADD BUTTON */
+.add-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: #2a2f34;
+  border: none;
+  color: #ffffff;
+  font-size: 26px;
+  font-weight: 400;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease;
+}
+
+.add-btn:hover {
+  background: #3a3f45;
+  transform: scale(1.05);
+}
+
+.menu-card {
+  background: #22272b;
+  border-radius: 12px;
+  padding: 15px;
+  transition: transform 0.2s ease;
+}
+
+.menu-card:hover {
+  transform: translateY(-4px);
+}
+
+.menu-img {
+  width: 100%;
+  height: 230px;
+  overflow: hidden;
+}
+.menu-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.menu-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 12px;
+}
+
+.menu-info h4 {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.menu-info span {
+  font-size: 14px;
+  color: #ff3b3b;
+}

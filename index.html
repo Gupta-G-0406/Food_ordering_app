@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Food Ordering System</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Google Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <div class="main">
+      <!-- SIDEBAR -->
+      <aside class="side-bar">
+        <div class="logo">
+          <img src="./assests/logo.svg" alt="Restaurant Logo" />
+          <p class="menu-title">Your Restaurant Menu</p>
+          <p class="slogan">Your Slogan</p>
+        </div>
+
+        <div class="quick-links">
+          <h4>Quick Links</h4>
+          <ol class="link-list">
+            <li>Home</li>
+            <li>Your Orders</li>
+            <li>Wallet</li>
+            <li>Profile</li>
+            <li>Logout</li>
+          </ol>
+        </div>
+
+        <div class="about-us">
+          <h4>More About Us</h4>
+          <ol class="link-list">
+            <li>Our Blog</li>
+            <li>Upcoming Dishes</li>
+            <li>Our Story</li>
+            <li>Social Media Links</li>
+          </ol>
+        </div>
+      </aside>
+
+      <!-- MAIN CONTENT -->
+      <section class="main-content">
+        <!-- NAVBAR -->
+        <div class="nav-element">
+          <div class="search">
+            <form>
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <input type="text" placeholder="Search Food Item" />
+            </form>
+          </div>
+
+          <button class="red-btn signup">Signup</button>
+          <button class="red-btn">Login</button>
+
+          <img src="./assests/logo.svg" alt="User Logo" class="small-logo" />
+        </div>
+
+        <!-- HERO -->
+        <div class="hero-img">
+          <img src="./assests/menu-image.svg" alt="Menu Banner" />
+        </div>
+
+        <!-- MENU -->
+        <section class="menu-section">
+          <h2>Menu</h2>
+          <div id="menu-container" class="menu-container"></div>
+        </section>
+      </section>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
